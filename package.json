@@ -8,8 +8,8 @@
     "react-dom": "^16.13.1"
   },
   "scripts": {
-    "start": "divi-scripts start",
-    "build": "divi-scripts build",
+    "start": "node init && divi-scripts start",
+    "build": "node init && divi-scripts build",
     "zip": "divi-scripts build && divi-scripts zip",
     "eject": "divi-scripts eject"
   },
